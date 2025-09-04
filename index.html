@@ -1,0 +1,81 @@
+<!--
+================================================================================
+PROJETO: Landing Page - Escola DNC
+TIPO: Projeto de Portfólio
+DESCRIÇÃO: Desenvolvimento de landing page para demonstração de habilidades
+OBJETIVO: Apresentação do curso Introdução ao Desenvolvimento Web
+SKILLS DEMONSTRADAS: HTML, CSS e JavaScript
+AUTOR: Flávio Alves da Cruz
+DATA: 01/09/2025
+STATUS: Concluído
+================================================================================
+-->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <title> Escola DNC </title>
+</head>
+<body>
+
+    <!-- Menu superior -->
+    
+    <div id="menu-superior">
+        <a href="https://www.escoladnc.com.br/"> <img src="./assets/logo/logo.svg" id='logo' alt="Not found"> </a>
+        <h1 id="titulo-superior">Dê os primeiros passos da sua carreira em Tecnologiass</h1>
+        <p id="paragrafo-superior">Inscreva-se no curso gratuito de Introdução à Tecnologia da DNC School e aprenda os principais fundamentos para construir experiências efetivas.</p>
+    </div>
+    
+    <!-- Menu informacional -->
+    
+    <div id="menu-informacional">
+        <p class="texto-informativo"> <img src="./assets/icons/certificado.svg" id='certificado' class="icone" alt="Not found"> Certificado de conclusão</p>
+        <p class="texto-informativo" > <img src="./assets/icons/duracao.svg" id='duracao' class="icone" alt="Not found"> 4 horas de conteúdo</p>
+        <p class="texto-informativo" > <img src="./assets/icons/video.svg" id="video" class="icone" alt="Not found"> Aulas online gravadas</p>
+    </div>
+
+    <!-- Seção vídeo -->
+
+    <div id="secao-video">
+        <iframe width="502" height="283" id="video" src="https://www.youtube.com/embed/ITxGkd9h4n4" title="DNC - A escola inovadora que forma profissionais de alta perfomance" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <div>
+            <h1 id="titulo-video"> Aprenda com especialistas e <br> comece seu primeiro projeto </h1> <br> <br>
+            <p id="texto-video"> Conheça o processo de desenvolvimento e entenda como utilizar <br> os principais métodos e ferramentas da área para resolver <br> problemas complexos. <br> <br> Conquiste seu certificado e desenvolva um projeto prático para <br> aplicar seus conhecimentos. </p>
+        </div>
+    </div>
+
+    <!-- Seção Carrossel -->
+
+     <div id="secao-carrossel">
+        <h1 id="titulo-carrossel"> Mais de 500 alunos já iniciaram seus estudos </h1>
+        <div id="div-cards">
+            <img id="seta-esquerda" onclick="RolarParaEsquerda()" class="setas" src="./assets/icons/seta-esquerda.svg" alt="Not found">
+            <img id="bruna" class="cards" src="./assets/cards/bruna.svg" alt="Not found">
+            <img id="leonardo" class="cards" src="./assets/cards/leonardo.svg" alt="Not found">
+            <img id="samantha" class="cards" src="./assets/cards/samantha.svg" alt="Not found">
+            <img id="seta-direita" onclick='RolarParaDireita()' class="setas" src="./assets/icons/seta-direita.svg" alt="Not found">
+        </div>
+     </div>
+    
+     <!-- Seção Formulário -->
+      <div id="secao-formulario">
+        <h1 id="titulo-formulario"> Comece agora mesmo e dê o próximo passo da sua carreira </h1>
+        <form action= "https://api.sheetmonkey.io/form/d5QAwXZuLvj7w2KCHJkwPU" method="post">
+            <input type="text" placeholder="Nome" name="Name" required> <br>
+            <input type="email" placeholder="E-mail" name="Email" required> <br>
+            <input type="number" placeholder="Telefone" name="Phone"> <br>
+            <input type="hidden" name="Created" value="x-sheetmonkey-current-date-time" />
+            <button type="submit"> Acesse a ementa grátis </button>
+        </form>
+
+      </div>
+
+    <script src="./assets/js/main.js"></script>
+</body>
+</html>
